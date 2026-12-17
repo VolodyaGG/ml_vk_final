@@ -158,11 +158,15 @@
     156.16401410337477
   ],
   "positive_count": 20177,
-  "platform_score": null,
+  "platform_score": 0.892,
   "changed_vs_control": 34,
   "environment": {
     "python": "3.14.7",
     "numpy": "2.4.2",
     "scipy": "1.18.1"
-  }
+  },
+  "platform_metric": "Public F1",
+  "submitted_at": "2026-12-17 17:16",
+  "private_score": null,
+  "submission_sha256": "b66816737a84b2586624dd9877d39f1d990dab153c20ab0236ced7795c2e107e"
 }
